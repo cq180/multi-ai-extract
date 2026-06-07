@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+*.exe
+
+# Local helper files
+*.vbs
+*exe.txt
+
+# Local config, secrets, and logs
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.local
+
+# PyQt / browser profile exports if copied into repo
+.multiai_*.json
+.multiai_browser_profile/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
